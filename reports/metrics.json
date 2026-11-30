@@ -1,0 +1,27 @@
+{
+  "LogReg (сырые признаки)": {
+    "roc_auc": 0.7174,
+    "gini": 0.4348
+  },
+  "LogReg (+ feature engineering)": {
+    "roc_auc": 0.759,
+    "gini": 0.518
+  },
+  "CatBoost (5-fold ансамбль)": {
+    "roc_auc": 0.7849,
+    "gini": 0.5699
+  },
+  "_catboost_oof": {
+    "roc_auc": 0.7906,
+    "gini": 0.5813
+  },
+  "_policy": {
+    "assumption": "маржа с хорошего = 1.0, потеря на дефолте = 5.0",
+    "best_threshold_pd": 0.137,
+    "approval_rate": 0.46,
+    "default_rate_approved": 0.083,
+    "default_rate_if_approve_all": 0.221,
+    "profit_per_applicant": 0.232,
+    "profit_if_approve_all": -0.327
+  }
+}
